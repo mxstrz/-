@@ -1,0 +1,245 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding-top: 60px; /* Відступ, щоб фіксоване меню не закривало контент */
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ЗАВДАННЯ 1 */
+.relative-container {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    border: 2px dashed #007bff;
+    margin-bottom: 20px;
+    background-color: #eaf4ff;
+}
+
+.relative-block {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    width: 150px;
+}
+
+.absolute-element {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    padding: 10px;
+    background-color: #ff6347;
+    color: white;
+    width: 150px;
+}
+
+.bg-image-container {
+    width: 100%;
+    height: 250px;
+    background-image: url('https://via.placeholder.com/800x600.png?text=Фонове+зображення');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    padding: 20px;
+    overflow: scroll;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.float-text-wrap::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.float-image-left {
+    float: left;
+    margin-right: 15px;
+    border: 2px solid #ccc;
+}
+
+.z-index-container {
+    position: relative;
+    height: 150px;
+    margin-top: 40px;
+    border: 1px solid #ddd;
+}
+
+.z-index-block-1, .z-index-block-2 {
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    text-align: center;
+    line-height: 80px;
+    border: 1px solid #000;
+}
+
+.z-index-block-1 {
+    background-color: #f1c40f;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+
+.z-index-block-2 {
+    background-color: #3498db;
+    top: 50px;
+    left: 50px;
+    color: white;
+    z-index: 2; /* Цей блок буде поверх першого */
+}
+
+/* ЗАВДАННЯ 2 */
+.fixed-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.fixed-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.fixed-menu li {
+    margin: 0 15px;
+}
+
+.fixed-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.fixed-menu a:hover {
+    color: #f1c40f;
+}
+
+.overflow-container {
+    height: 200px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow: scroll;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+}
+
+.float-right-container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.float-image-right {
+    float: right;
+    margin-left: 15px;
+    border: 2px solid #ccc;
+}
+
+/* ЗАВДАННЯ 3 */
+.task3-container {
+    position: relative;
+    padding: 20px;
+    background-color: #e9ecef;
+    border: 1px solid #ddd;
+    min-height: 400px;
+}
+
+.absolute-task3 {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 200px;
+    height: 100px;
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    z-index: 3; /* Використання z-index для накладання */
+}
+
+.bg-image-task3 {
+    width: 90%;
+    height: 250px;
+    background-image: url('https://via.placeholder.com/800x600.png?text=Фон+з+прокруткою');
+    background-size: cover;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    padding: 15px;
+    overflow: scroll;
+    box-sizing: border-box;
+    margin: 20px 0;
+}
+
+.float-right-task3::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.float-image-task3 {
+    float: right;
+    margin-left: 15px;
+    border: 2px solid #ccc;
+}
+
+.z-index-task3-container {
+    position: relative;
+    height: 150px;
+    margin-top: 40px;
+    border: 1px solid #ddd;
+}
+
+.z-index-task3-1, .z-index-task3-2 {
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    text-align: center;
+    line-height: 80px;
+    border: 1px solid #000;
+}
+
+.z-index-task3-1 {
+    background-color: #ffc107;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+
+.z-index-task3-2 {
+    background-color: #17a2b8;
+    top: 50px;
+    left: 50px;
+    color: white;
+    z-index: 2;
+}

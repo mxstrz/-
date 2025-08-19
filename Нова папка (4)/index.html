@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приклад позиціонування та верстки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed-menu">
+        <ul>
+            <li><a href="#section1">Завдання 1</a></li>
+            <li><a href="#section2">Завдання 2</a></li>
+            <li><a href="#section3">Завдання 3</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="section1">
+            <h2>Завдання 1</h2>
+            <div class="relative-container">
+                <div class="relative-block">
+                    Відносний блок
+                </div>
+                <div class="absolute-element">
+                    Абсолютний елемент
+                </div>
+            </div>
+
+            <div class="bg-image-container">
+                <p>Тут прокручуваний текст над фоновим зображенням. Цей контейнер має властивості `overflow: scroll`.</p>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus.
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus.
+                </p>
+            </div>
+            
+            <div class="float-text-wrap">
+                <img src="https://via.placeholder.com/150" alt="Зображення з обтіканням" class="float-image-left">
+                <p>
+                    Це зображення має властивість `float: left`, тому текст обтікає його. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus.
+                </p>
+            </div>
+
+            <div class="z-index-container">
+                <div class="z-index-block-1">
+                    Блок з `z-index: 1`
+                </div>
+                <div class="z-index-block-2">
+                    Блок з `z-index: 2` (поверх першого)
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="section2">
+            <h2>Завдання 2</h2>
+            <div class="overflow-container">
+                <p>
+                    Цей блок має `overflow: scroll`, щоб показати, як він прокручується. Це довгий, довгий текст для демонстрації...
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus. Phasellus in odio. Pellentesque a sem. 
+                    <br><br>
+                    Quisque aliquet. Nullam eget nisl. Nam quis nulla. Integer malesuada. In in enim a arcu. Sed molestie, ante et a leo.
+                    <br><br>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus.
+                    <br><br>
+                    Quisque aliquet. Nullam eget nisl. Nam quis nulla. Integer malesuada. In in enim a arcu. Sed molestie, ante et a leo.
+                </p>
+            </div>
+
+            <div class="float-right-container">
+                <img src="https://via.placeholder.com/150" alt="Зображення з обтіканням справа" class="float-image-right">
+                <p>
+                    Це зображення має властивість `float: right`, і текст обтікає його зліва. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus. Phasellus in odio. Pellentesque a sem. Quisque aliquet. Nullam eget nisl. Nam quis nulla.
+                </p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="section3">
+            <h2>Завдання 3</h2>
+            <div class="task3-container">
+                <div class="absolute-task3">
+                    Блок з `position: absolute`
+                </div>
+                <div class="bg-image-task3">
+                    <p>
+                        Цей блок має фонове зображення та `overflow: scroll`.
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum.
+                        <br><br>
+                        Praesent quis leo vel metus. Phasellus in odio. Pellentesque a sem. Quisque aliquet. Nullam eget nisl. Nam quis nulla. Integer malesuada. In in enim a arcu. Sed molestie, ante et a leo.
+                    </p>
+                </div>
+                <div class="float-right-task3">
+                    <img src="https://via.placeholder.com/150" alt="Зображення для обтікання" class="float-image-task3">
+                    <p>
+                        Текст обтікає зображення справа. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at elementum dictum. Praesent quis leo vel metus. Phasellus in odio. Pellentesque a sem.
+                    </p>
+                </div>
+                <div class="z-index-task3-container">
+                    <div class="z-index-task3-1">
+                        `z-index: 1`
+                    </div>
+                    <div class="z-index-task3-2">
+                        `z-index: 2` (поверх)
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
